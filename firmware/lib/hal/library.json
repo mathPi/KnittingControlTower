@@ -1,0 +1,7 @@
+{
+  "name": "hal",
+  "version": "0.1.0",
+  "description": "Accès au matériel de l'ESP32-S3 : laser et écho de la photodiode",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}

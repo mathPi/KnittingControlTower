@@ -1,0 +1,7 @@
+{
+  "name": "detection",
+  "version": "0.1.0",
+  "description": "Démodulation de l'écho laser et décodage de l'étiquette du chariot (indépendant du matériel)",
+  "frameworks": "*",
+  "platforms": "*"
+}

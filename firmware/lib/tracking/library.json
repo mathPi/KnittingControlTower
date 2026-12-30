@@ -1,0 +1,7 @@
+{
+  "name": "tracking",
+  "version": "0.1.0",
+  "description": "Comptage des rangs et du sens, incohérences et corrections (indépendant du matériel)",
+  "frameworks": "*",
+  "platforms": "*"
+}

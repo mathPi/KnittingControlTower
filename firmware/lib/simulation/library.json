@@ -1,0 +1,7 @@
+{
+  "name": "simulation",
+  "version": "0.1.0",
+  "description": "Simulateur du chariot et de la chaîne optique, pour les tests sur PC uniquement",
+  "frameworks": "*",
+  "platforms": "native"
+}

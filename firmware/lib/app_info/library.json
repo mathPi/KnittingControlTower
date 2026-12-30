@@ -1,0 +1,7 @@
+{
+  "name": "app_info",
+  "version": "0.1.0",
+  "description": "Informations de version du firmware (indépendant du matériel)",
+  "frameworks": "*",
+  "platforms": "*"
+}

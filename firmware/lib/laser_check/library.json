@@ -1,0 +1,7 @@
+{
+  "name": "laser_check",
+  "version": "0.1.0",
+  "description": "Vérifications du laser modulé à partir du signal de la photodiode (indépendant du matériel)",
+  "frameworks": "*",
+  "platforms": "*"
+}
